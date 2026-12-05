@@ -1,0 +1,36 @@
+sentinela-iot-ai/
+│
+├── firmware/
+│   └── esp32-micropython/
+│
+├── backend/
+│   ├── api/
+│   ├── mqtt_consumer/
+│   └── services/
+│
+├── ai/
+│   ├── data_processing/
+│   ├── anomaly_detection/
+│   ├── model_training/
+│   └── rag_assistant/
+│
+├── dashboard/
+│
+├── database/
+│
+├── infrastructure/
+│   ├── docker/
+│   └── mosquitto/
+│
+├── tests/
+│
+├── security/
+│   ├── threat-model.md
+│   └── security-checklist.md
+│
+├── docs/
+│   ├── architecture.md
+│   ├── api.md
+│   └── installation.md
+│
+└── README.md
