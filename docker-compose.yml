@@ -35,6 +35,23 @@ services:
       - ./backend/api/app:/code
     ports:
       - "${API_PORT:-8000}:8000"
+      - "127.0.0.1:5678:5678"
+    command:
+      [
+        "python",
+        "-m",
+        "debugpy",
+        "--listen",
+        "0.0.0.0:5678",
+        "-m",
+        "fastapi",
+        "dev",
+        "exemplo.py",
+        "--host",
+        "0.0.0.0",
+        "--port",
+        "8000"
+      ]
     depends_on:
       database:
         condition: service_healthy
