@@ -7,3 +7,36 @@ services:
       POSTGRES_DB: ${POSTGRES_DB:-mydb}
     ports:
       - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  redis:
+    image: redis:latest
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+  api:
+    build: ./backend/api
+    environment:
+      - WATCHFILES_FORCE_POLLING=true # This is needed for hot reloading to work on windows  (fix watch feature) for python
+      - WATCHPACK_POLLING=true # This is needed for hot reloading to work on windows  (fix watch feature)
+      - CHOKIDAR_USEPOLLING=true # This is needed for hot reloading to work on windows (fix watch feature)
+      - FORCE_COLOR="1" # This forces colors in the terminal + fix chalk colors
+      - PYTHONUNBUFFERED=1 # This stops Python
+      - PYTHONDONTWRITEBYTECODE=1 # Stops the interpreter from writing compiled .pyc bytecode files (and __pycache__ folders) to disk when importing modules. Python still compiles code in memory to run it, so execution continues normally without caching .pyc files on disk
+    volumes:
+      - ./backend/api/app:/code
+    ports:
+      - "${API_PORT:-8000}:8000"
+    depends_on:
+      database:
+        condition: service_healthy
+      redis:
+        condition: service_healthy

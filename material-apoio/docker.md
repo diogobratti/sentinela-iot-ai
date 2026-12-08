@@ -1,0 +1,1 @@
+Para isolar a aplicação e rodar tudo em docker (usando o docker compose) é necessário criar um Dockerfile. Nele será executado o pip install e o alembic (migrations). Depois com o docker compose cria-se os volumes para compartilhar o código da aplicação com o docker.
