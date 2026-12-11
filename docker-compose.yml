@@ -24,6 +24,8 @@ services:
       start_period: 10s
   api:
     build: ./backend/api
+    env_file:
+      - ./.env
     environment:
       - WATCHFILES_FORCE_POLLING=true # This is needed for hot reloading to work on windows  (fix watch feature) for python
       - WATCHPACK_POLLING=true # This is needed for hot reloading to work on windows  (fix watch feature)
@@ -32,7 +34,7 @@ services:
       - PYTHONUNBUFFERED=1 # This stops Python
       - PYTHONDONTWRITEBYTECODE=1 # Stops the interpreter from writing compiled .pyc bytecode files (and __pycache__ folders) to disk when importing modules. Python still compiles code in memory to run it, so execution continues normally without caching .pyc files on disk
     volumes:
-      - ./backend/api/app:/code
+      - ./backend/api/app:/code/app
     ports:
       - "${API_PORT:-8000}:8000"
       - "127.0.0.1:5678:5678"
@@ -46,7 +48,7 @@ services:
         "-m",
         "fastapi",
         "dev",
-        "exemplo.py",
+        "app/main.py",
         "--host",
         "0.0.0.0",
         "--port",
