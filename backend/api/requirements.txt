@@ -2,3 +2,6 @@ fastapi[standard]
 pytest
 ruff
 debugpy
+sqlalchemy
+psycopg[binary]
+alembic
