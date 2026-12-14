@@ -35,6 +35,7 @@ services:
       - PYTHONDONTWRITEBYTECODE=1 # Stops the interpreter from writing compiled .pyc bytecode files (and __pycache__ folders) to disk when importing modules. Python still compiles code in memory to run it, so execution continues normally without caching .pyc files on disk
     volumes:
       - ./backend/api/app:/code/app
+      - ./backend/api/tests:/code/tests:ro
     ports:
       - "${API_PORT:-8000}:8000"
       - "127.0.0.1:5678:5678"
