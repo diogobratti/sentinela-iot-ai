@@ -36,6 +36,8 @@ services:
     volumes:
       - ./backend/api/app:/code/app
       - ./backend/api/tests:/code/tests:ro
+      - ./backend/api/alembic.ini:/code/alembic.ini
+      - ./backend/api/migrations:/code/migrations
     ports:
       - "${API_PORT:-8000}:8000"
       - "127.0.0.1:5678:5678"
