@@ -5,8 +5,8 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models import Todo
-from app.schemas import TodoRead, TodoCreate
+from app.models.todo import Todo
+from app.schemas.todo import TodoRead, TodoCreate
 
 router = APIRouter(prefix="/todos", tags=["todos"])
 
