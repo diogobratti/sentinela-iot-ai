@@ -2,7 +2,7 @@ import os
 from collections.abc import Iterator
 
 from sqlalchemy import URL, create_engine
-from sqlalchemy.orm import DeclarativeBase, sessionmaker
+from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 database_url = URL.create(
     drivername="postgresql+psycopg",
