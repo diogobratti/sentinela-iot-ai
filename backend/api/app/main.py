@@ -2,7 +2,7 @@ import os
 
 from fastapi import FastAPI
 
-from app.routers import todos
+from app.routers import todos, users
 
 title = "API Sentinela IoT AI"
 description = (
@@ -25,3 +25,4 @@ def health() -> dict[str, str]:
 
 
 app.include_router(todos.router)
+app.include_router(users.router)

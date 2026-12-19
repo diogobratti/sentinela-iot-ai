@@ -2,6 +2,9 @@ from logging.config import fileConfig
 
 from app.database import Base, database_url, engine
 from app.models.todo import Todo  # noqa: F401
+from app.models.user import User  # noqa: F401
+from app.models.role import Role  # noqa: F401
+from app.models.user_role import user_roles  # noqa: F401
 
 from alembic import context
 

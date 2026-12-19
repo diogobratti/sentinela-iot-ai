@@ -1,0 +1,5 @@
+Continuando a saga de aprender python, decidi tentar escrever o CRUD do TODO, sem ajuda direta de IA. A ideia é cumprir os mesmos requisitos do prompt que usei anteriormente:
+"estou tentando aprender fastapi. construa um crud de um todo com usuarios e autenticação e autorização. faça também testes. utilize as melhores práticas de desenvolvimento de software. para persistir os dados use postegres em um container docker"
+A parte das melhores práticas certamente será a mais complexa.
+Mas antes, criei um CRUD simples para eu fazer o ciclo todo de SQLAlchemy, schemas Pydantic, migrations e rotas.
+Fiz tudo rodando num ambiente docker com Postgres.

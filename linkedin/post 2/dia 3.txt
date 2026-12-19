@@ -1,0 +1,6 @@
+Eu comecei a aprender fastAPI com auxílio da IA. Este foi meu prompt:
+"estou tentando aprender fastapi. construa um crud de um todo com usuarios e autenticação e autorização. faça também testes. utilize as melhores práticas de desenvolvimento de software. para persistir os dados use postegres em um container docker"
+A IA gerou um projeto que rodou, mas as rotas não funcionavam. Foi bom para aprender a debugar em python usando o docker compose.
+A ideia é entender como fastAPI funciona. Outra coisa que quero aprender é jwt com oAuth, eu sei os conceitos mas nunca fiz na prática.
+Estou conseguindo ler o código e entender boa parte. O problema é a velha mania de querer entender a fundo o que está acontecendo, não conseguir e se frustrar.
+Por fim, a velocidade de aprendizado está longe desses vídeos de influenciadores. Devagar e sempre.

@@ -1,0 +1,19 @@
+After 15+ years of governament service and 40+ years old, I'm feeling obsolete.
+At the begging in this job, I've worked overseeing public contracts and SQL queries at Oracle databases. Then, I've leaded my team for a while. After that, a Laravel, PHP and MySQL project. And finally a huge PHP and MySQL system.
+The last two I still work with, sustaining it and developing new features.
+However, a feeling of being stuck started to grow. Beside that, to watch the world change with AI make it worse.
+In this context came the idea of create a project to learn and practice new things.
+Starting with python.
+The initial plan is to create a Rest API with fastAPI just to get used. Meanwhile, I will register here my experiences and feelings.
+
+
+
+Depois de mais de 15 anos de serviço público e mais de 40 anos de idade, estou me sentindo obsoleto. 
+No início deste cargo, trabalhei com fiscalização de contrato e consultas SQL no Oracle. Na sequência, liderança de equipe. Depois, veio o projeto com PHP, MySQL e Laravel. E, por fim, PHP com MySQL em um sistema enorme.
+Estes dois últimos, em PHP, continuo trabalhando ativamente, tanto na sustentação como no desenvolvimento de novas funcionalidades.
+Acontece que o sentimento de estagnação começou a crescer e ver o mundo se transformar com IA só potencializou esse sentimento.
+Foi então que veio a ideia de criar um projeto para aprender e praticar coisas novas.
+Começando com python.
+O projeto inicial é fazer uma API Rest com fastAPI só para pegar o jeito. E enquanto isso, vou documentando aqui os achados, experiências e sentimentos.
+
+#PHP #MySQL #python #Laravel
